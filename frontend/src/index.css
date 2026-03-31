@@ -1,0 +1,57 @@
+/* Reset everything */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root settings */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Full screen layout */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Body clean */
+body {
+  margin: 0;
+  background-color: #0f2027;
+  color: #ffffff;
+}
+
+/* Remove default flex behavior (IMPORTANT) */
+/* ❌ no display:flex here */
+
+/* Links */
+a {
+  font-weight: 500;
+  color: #4caf50;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}

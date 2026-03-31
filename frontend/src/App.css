@@ -1,0 +1,44 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen root */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Body base */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #0f2027;
+  color: #ffffff;
+}
+
+/* Smooth text rendering */
+h1, h2, h3, p {
+  margin: 0;
+}
+
+/* Optional: smoother UI feel */
+button, input {
+  font-family: inherit;
+  outline: none;
+  border: none;
+}
+
+/* Subtle hover effect (premium touch) */
+button:hover {
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* Card hover effect (glass UI enhancement) */
+.card-hover:hover {
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
